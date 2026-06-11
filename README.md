@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jacob Dickman 👋</h1>
 <h3 align="center">I am a graduate from Rutgers University with a BA in Computer Science and Mathematics. Currently I am doing research under NYU professor Dennis Shasha involving LLM response generation, data retrieval, and RAGAS metrics. Alongside my research I am always creating new personal projects to both boost my creativity and keep my learning active as the world of computer science is always evolving! I love learning new concepts and applying them to my work and currently I am dipping my toes into system design!</h3>
 
-- 🔭 I’m currently working on **research under professor Shasha at NYU as well as personal projects uploaded here to my profile!research under professor Shasha at NYU as well as personal projects uploaded here to my profile!**
+- 🔭 I’m currently working on **research under professor Shasha at NYU as well as personal projects uploaded here to my profile!**
 
 - 🌱 I’m currently learning **System design.**
 
@@ -15,7 +15,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/jacob-dickman-6a6442343" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/jacob-dickman-6a6442343" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/jacob-dickman-6a6442343/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/jacob-dickman-6a6442343" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
